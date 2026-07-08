@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mekbul Kelifa Abdella | Health Diplomacy & Public Health Official</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            50: '#ecfdf5', 100: '#d1fae5', 200: '#a7f3d0', 300: '#6ee7b7', 400: '#34d399', 500: '#10b981', 600: '#059669', 700: '#047857', 800: '#065f46', 900: '#064e3b', 950: '#022c22',
+                        },
+                        gold: {
+                            400: '#fbbf24', 500: '#f59e0b', 600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .light .glass {
+            background: rgba(0, 0, 0, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, #10b981, #f59e0b, transparent);
+            transform: translateX(-50%);
+        }
+        @media (max-width: 768px) {
+            .timeline-line::before { left: 20px; }
+        }
+        .policy-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .policy-card:hover {
+            transform: translateY(-5px);
+            border-color: #10b981;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="text-xl font-bold bg-gradient-to-r from-emerald-500 to-gold-500 bg-clip-text text-transparent">
+                    MKA.
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="hover:text-emerald-500 transition-colors">About</a>
+                    <a href="#policy" class="hover:text-emerald-500 transition-colors font-semibold">Policy Spotlight</a>
+                    <a href="#expertise" class="hover:text-emerald-500 transition-colors">Expertise</a>
+                    <a href="#experience" class="hover:text-emerald-500 transition-colors">Experience</a>
+                    <a href="#contact" class="hover:text-emerald-500 transition-colors">Contact</a>
+                    <button id="theme-toggle" class="p-2 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="p-2 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden glass absolute w-full px-4 py-6 space-y-4 flex flex-col text-center">
+            <a href="#about" class="py-2 hover:text-emerald-500">About</a>
+            <a href="#policy" class="py-2 hover:text-emerald-500">Policy Spotlight</a>
+            <a href="#expertise" class="py-2 hover:text-emerald-500">Expertise</a>
+            <a href="#experience" class="py-2 hover:text-emerald-500">Experience</a>
+            <a href="#contact" class="py-2 hover:text-emerald-500">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 px-4 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10 opacity-20 dark:opacity-30">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-emerald-500 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-20 right-10 w-72 h-72 bg-gold-500 rounded-full blur-[120px]"></div>
+        </div>
+        
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="mb-6 inline-block px-4 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-sm font-medium uppercase tracking-wider">
+                Chief Public Health Officer | MA Diplomacy & International Relations
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">
+                Mekbul Kelifa <span class="text-emerald-500 dark:text-emerald-400">Abdella</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Bridging the gap between <span class="text-slate-900 dark:text-white font-semibold">clinical excellence</span>, 
+                <span class="text-slate-900 dark:text-white font-semibold">geopolitical strategy</span>, and 
+                <span class="text-slate-900 dark:text-white font-semibold">global health governance</span>.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#policy" class="px-8 py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-full font-medium transition-all transform hover:scale-105 shadow-lg shadow-emerald-600/20">
+                    Read Policy Brief
+                </a>
+                <a href="#contact" class="px-8 py-3 glass rounded-full font-medium hover:bg-slate-200 dark:hover:bg-slate-800 transition-all">
+                    Professional Inquiry
+                </a>
+            </div>
+            
+            <div class="mt-12 flex justify-center space-x-6 text-2xl text-slate-500 dark:text-slate-400">
+                <a href="https://linkedin.com/in/mekbul-kelifa-78597a342" target="_blank" class="hover:text-emerald-500 transition-colors"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:kelifamekbul9@gmail.com" class="hover:text-emerald-500 transition-colors"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+251917543017" class="hover:text-emerald-500 transition-colors"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Policy Spotlight Section -->
+    <section id="policy" class="py-20 px-4 bg-slate-100 dark:bg-slate-900/70 border-y border-emerald-500/10">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-gold-500 font-bold uppercase tracking-widest text-sm">Institute of Foreign Affairs (IFA)</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">Policy Spotlight: National Health Diplomacy</h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                    A strategic analysis and joint recommendation to the Ministry of Foreign Affairs (MoFA) and the Ministry of Health (MoH), FDRE.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Column 1: The Gap -->
+                <div class="policy-card p-8 rounded-3xl glass border-t-4 border-t-slate-400">
+                    <div class="w-12 h-12 bg-slate-200 dark:bg-slate-800 rounded-full flex items-center justify-center text-xl mb-6">
+                        <i class="fas fa-exclamation-triangle text-slate-600 dark:text-slate-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">The Institutional Gap</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        Despite hosting the AU, Africa CDC, and UNECA, Ethiopia lacks a dedicated <span class="text-slate-900 dark:text-white font-semibold">Health Diplomacy Unit</span> within MoFA.
+                    </p>
+                    <ul class="text-xs space-y-2 text-slate-500 dark:text-slate-400">
+                        <li class="flex items-start"><i class="fas fa-minus text-emerald-500 mt-1 mr-2"></i> No formal inter-ministerial coordination between MoFA and MoH.</li>
+                        <li class="flex items-start"><i class="fas fa-minus text-emerald-500 mt-1 mr-2"></i> Lack of a trained health-diplomat cadre for WHO/AU negotiations.</li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: The Analysis -->
+                <div class="policy-card p-8 rounded-3xl glass border-t-4 border-t-gold-500 shadow-xl">
+                    <div class="w-12 h-12 bg-gold-500/20 rounded-full flex items-center justify-center text-xl mb-6">
+                        <i class="fas fa-microscope text-gold-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Strategic Analysis</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        Analysis of regional peers (South Africa, Rwanda, Kenya) reveals that health is now a primary tool for <span class="text-slate-900 dark:text-white font-semibold">foreign policy leverage</span>.
+                    </p>
+                    <ul class="text-xs space-y-2 text-slate-500 dark:text-slate-400">
+                        <li class="flex items-start"><i class="fas fa-check text-gold-500 mt-1 mr-2"></i> Referencing the 2025 WHO Pandemic Agreement & 2024 IHR.</li>
+                        <li class="flex items-start"><i class="fas fa-check text-gold-500 mt-1 mr-2"></i> Linking health security to the GERD and Nile Basin geopolitics.</li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: The Solution -->
+                <div class="policy-card p-8 rounded-3xl glass border-t-4 border-t-emerald-500">
+                    <div class="w-12 h-12 bg-emerald-500/20 rounded-full flex items-center justify-center text-xl mb-6">
+                        <i class="fas fa-lightbulb text-emerald-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">The Roadmap</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4">
+                        A phased institutional response to convert Ethiopia's convening power into <span class="text-slate-900 dark:text-white font-semibold">diplomatic advantage</span>.
+                    </p>
+                    <ul class="text-xs space-y-2 text-slate-500 dark:text-slate-400">
+                        <li class="flex items-start"><i class="fas fa-arrow-right text-emerald-500 mt-1 mr-2"></i> <strong class="text-slate-900 dark:text-white">Short term:</strong> Establish a Health Diplomacy Desk in MoFA.</li>
+                        <li class="flex items-start"><i class="fas fa-arrow-right text-emerald-500 mt-1 mr-2"></i> <strong class="text-slate-900 dark:text-white">Medium term:</strong> National Health Diplomacy Strategy & Training Program.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <div class="inline-block p-1 rounded-2xl bg-gradient-to-r from-emerald-500 via-gold-500 to-emerald-500">
+                    <div class="bg-slate-900 rounded-xl px-8 py-4 flex items-center justify-between gap-8">
+                        <span class="text-slate-300 text-sm font-medium italic">"Closing the Gap: The Case for a National Health Diplomacy Strategy for Ethiopia" (June 2026)</span>
+                        <a href="#" class="text-white font-bold text-sm flex items-center hover:text-emerald-400 transition-colors">
+                            Read Full Brief <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative">
+                <div class="aspect-square rounded-2xl overflow-hidden border-4 border-emerald-500/20 relative z-10">
+                    <img src="https://images.unsplash.com/photo-1559839733-727072582c37?auto=format&fit=crop&q=80&w=800" alt="Mekbul Kelifa Abdella" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500">
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-gold-500 rounded-full -z-0 opacity-20 blur-2xl"></div>
+                <div class="absolute -top-4 -left-4 z-20 bg-white dark:bg-slate-800 p-3 rounded-xl shadow-xl border-l-4 border-emerald-500">
+                    <p class="text-xs font-bold text-slate-500 uppercase">Certified CPHO</p>
+                    <p class="text-sm font-bold">Lic. No. CPHO-250/2015</p>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold flex items-center">
+                    <span class="w-10 h-1 bg-emerald-500 mr-4"></span>Professional Profile
+                </h2>
+                <div class="text-slate-600 dark:text-slate-400 leading-relaxed text-lg space-y-4">
+                    <p>
+                        I am a <strong class="text-slate-900 dark:text-white">Licensed Chief Public Health Officer</strong> and clinician with 9 years of progressive experience, integrating frontline clinical expertise with advanced training in <strong class="text-slate-900 dark:text-white">multilateral diplomacy and treaty law</strong>.
+                    </p>
+                    <p>
+                        My unique positioning allows me to translate complex clinical data—such as TB adherence management and disease surveillance—into <strong class="text-emerald-600 dark:text-emerald-400">actionable foreign policy recommendations</strong>.
+                    </p>
+                    <p>
+                        Fluent in <span class="text-slate-900 dark:text-white font-medium">Amharic, Afan Oromo, English, and Arabic</span>, I possess the cross-cultural competence required to navigate East African, Islamic, and multilateral diplomatic contexts.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+                    <div class="p-2 text-center rounded-lg glass">
+                        <p class="text-xs text-slate-500 uppercase">Amharic</p>
+                        <p class="font-bold text-sm">Native</p>
+                    </div>
+                    <div class="p-2 text-center rounded-lg glass">
+                        <p class="text-xs text-slate-500 uppercase">Afan Oromo</p>
+                        <p class="font-bold text-sm">Native</p>
+                    </div>
+                    <div class="p-2 text-center rounded-lg glass">
+                        <p class="text-xs text-slate-500 uppercase">English</p>
+                        <p class="font-bold text-sm">Professional</p>
+                    </div>
+                    <div class="p-2 text-center rounded-lg glass">
+                        <p class="text-xs text-slate-500 uppercase">Arabic</p>
+                        <p class="font-bold text-sm">Proficient</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="py-20 px-4 bg-slate-100 dark:bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Core Competencies</h2>
+                <p class="text-slate-600 dark:text-slate-400">A rare hybrid of medical authority and diplomatic strategy</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl glass hover:border-emerald-500 transition-all group">
+                    <div class="w-12 h-12 bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-500 group-hover:text-white transition-all">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Clinical Authority</h3>
+                    <ul class="space-y-3 text-slate-600 dark:text-slate-400 text-sm">
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-500 mt-1 mr-3 text-xs"></i>TB Control, DOTS & Adherence</li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-500 mt-1 mr-3 text-xs"></i>PHCG Clinical Guideline ToT</li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-500 mt-1 mr-3 text-xs"></i>Epidemiological Surveillance</li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-500 mt-1 mr-3 text-xs"></i>Emergency Health Response</li>
+                    </ul>
+                </div>
+                <div class="p-8 rounded-2xl glass hover:border-gold-500 transition-all group">
+                    <div class="w-12 h-12 bg-gold-500/20 text-gold-600 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-white transition-all">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Health Diplomacy</h3>
+                    <ul class="space-y-3 text-slate-600 dark:text-slate-400 text-sm">
+                        <li class="flex items-start"><i class="fas fa-check text-gold-500 mt-1 mr-3 text-xs"></i>WHO Pandemic Agreement Analysis</li>
+                        <li class="flex items-start"><i class="fas fa-check text-gold-500 mt-1 mr-3 text-xs"></i>Nile Basin Water-Health Nexus</li>
+                        <li class="flex items-start"><i class="fas fa-check text-gold-500 mt-1 mr-3 text-xs"></i>AU & Africa CDC Frameworks</li>
+                        <li class="flex items-start"><i class="fas fa-check text-gold-500 mt-1 mr-3 text-xs"></i>Multilateral Negotiation</li>
+                    </ul>
+                </div>
+                <div class="p-8 rounded-2xl glass hover:border-blue-500 transition-all group">
+                    <div class="w-12 h-12 bg-blue-500/20 text-blue-600 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-blue-500 group-hover:text-white transition-all">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Governance & Policy</h3>
+                    <ul class="space-y-3 text-slate-600 dark:text-slate-400 text-sm">
+                        <li class="flex items-start"><i class="fas fa-check text-blue-500 mt-1 mr-3 text-xs"></i>Institutional Proposal Architecture</li>
+                        <li class="flex items-start"><i class="fas fa-check text-blue-500 mt-1 mr-3 text-xs"></i>Islamic Social Finance (Zakat/Waqf)</li>
+                        <li class="flex items-start"><i class="fas fa-check text-blue-500 mt-1 mr-3 text-xs"></i>Treaty Analysis & Policy Briefs</li>
+                        <li class="flex items-start"><i class="fas fa-check text-blue-500 mt-1 mr-3 text-xs"></i>Health Security Frameworks</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Professional Trajectory</h2>
+                <p class="text-slate-600 dark:text-slate-400">Bridging the clinic and the diplomatic corps</p>
+            </div>
+
+            <div class="relative timeline-line">
+                <div class="mb-12 flex flex-col md:flex-row items-center justify-between w-full">
+                    <div class="hidden md:block w-5/12"></div>
+                    <div class="z-10 w-10 h-10 bg-gold-500 rounded-full border-4 border-slate-50 dark:border-slate-950 shadow-xl"></div>
+                    <div class="w-full md:w-5/12 pl-10 md:pl-0">
+                        <div class="p-6 rounded-2xl glass hover:border-gold-500 transition-all">
+                            <span class="text-gold-500 font-bold text-sm">2025 – Present</span>
+                            <h3 class="text-xl font-bold">Policy Researcher & Author</h3>
+                            <p class="text-slate-500 dark:text-slate-400 mb-3">Institute of Foreign Affairs (IFA), FDRE</p>
+                            <p class="text-slate-600 dark:text-slate-400">Authored high-level recommendations for a National Health Diplomacy Strategy. Benchmarked institutional reforms against regional peers and developed phased budget frameworks.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-12 flex flex-col md:flex-row-reverse items-center justify-between w-full">
+                    <div class="hidden md:block w-5/12"></div>
+                    <div class="z-10 w-10 h-10 bg-emerald-500 rounded-full border-4 border-slate-50 dark:border-slate-950 shadow-xl"></div>
+                    <div class="w-full md:w-5/12 pr-10 md:pr-0 text-left md:text-right">
+                        <div class="p-6 rounded-2xl glass hover:border-emerald-500 transition-all">
+                            <span class="text-emerald-500 font-bold text-sm">2017 – Present</span>
+                            <h3 class="text-xl font-bold">Chief Public Health Officer & Clinician</h3>
+                            <p class="text-slate-500 dark:text-slate-400 mb-3">Goro Health Center, Addis Ababa</p>
+                            <p class="text-slate-600 dark:text-slate-400">Clinical lead for TB/HIV care, OPD Team Leader, and MoH Certified Trainer of Trainers. managing essential healthcare delivery for urban populations.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-12 flex flex-col md:flex-row items-center justify-between w-full">
+                    <div class="hidden md:block w-5/12"></div>
+                    <div class="z-10 w-10 h-10 bg-emerald-500 rounded-full border-4 border-slate-50 dark:border-slate-950 shadow-xl"></div>
+                    <div class="w-full md:w-5/12 pl-10 md:pl-0">
+                        <div class="p-6 rounded-2xl glass hover:border-emerald-500 transition-all">
+                            <span class="text-emerald-500 font-bold text-sm">2021</span>
+                            <h3 class="text-xl font-bold">TB Programme Collaborator</h3>
+                            <p class="text-slate-500 dark:text-slate-400 mb-3">KNCV Tuberculosis Foundation / ASCENT</p>
+                            <p class="text-slate-600 dark:text-slate-400">Implemented Medication Label Technology for TB adherence and applied rigorous Human Subject Research Ethics frameworks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-slate-100 dark:bg-slate-900/50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Professional Engagement</h2>
+            <p class="text-slate-600 dark:text-slate-400 mb-12">Seeking strategic collaboration with WHO, Africa CDC, African Union, and Global Health Research Institutions.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass p-8 rounded-2xl text-left">
+                    <h3 class="text-xl font-bold mb-6">Direct Contact</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center group cursor-pointer">
+                            <div class="w-10 h-10 bg-emerald-500/10 text-emerald-500 rounded-full flex items-center justify-center mr-4 group-hover:bg-emerald-500 group-hover:text-white transition-all">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span class="text-slate-600 dark:text-slate-400">kelifamekbul9@gmail.com</span>
+                        </div>
+                        <div class="flex items-center group cursor-pointer">
+                            <div class="w-10 h-10 bg-emerald-500/10 text-emerald-500 rounded-full flex items-center justify-center mr-4 group-hover:bg-emerald-500 group-hover:text-white transition-all">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <span class="text-slate-600 dark:text-slate-400">linkedin.com/in/mekbul-kelifa...</span>
+                        </div>
+                        <div class="flex items-center group cursor-pointer">
+                            <div class="w-10 h-10 bg-emerald-500/10 text-emerald-500 rounded-full flex items-center justify-center mr-4 group-hover:bg-emerald-500 group-hover:text-white transition-all">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <span class="text-slate-600 dark:text-slate-400">+251 917 543 017</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="space-y-4 text-left">
+                    <input type="text" placeholder="Full Name" class="w-full px-4 py-3 rounded-xl glass focus:ring-2 focus:ring-emerald-500 outline-none transition-all">
+                    <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-xl glass focus:ring-2 focus:ring-emerald-500 outline-none transition-all">
+                    <textarea placeholder="Institutional Inquiry or Proposal" rows="4" class="w-full px-4 py-3 rounded-xl glass focus:ring-2 focus:ring-emerald-500 outline-none transition-all"></textarea>
+                    <button class="w-full py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold transition-all shadow-lg shadow-emerald-600/20">
+                        Send Inquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 text-center border-t border-slate-200 dark:border-slate-800">
+        <div class="text-2xl font-bold bg-gradient-to-r from-emerald-500 to-gold-500 bg-clip-text text-transparent mb-4">
+            MKA.
+        </div>
+        <p class="text-slate-500 dark:text-slate-400 text-sm">
+            &copy; 2026 Mekbul Kelifa Abdella. Expert in Global Health Diplomacy & Public Health.
+        </p>
+        <div class="mt-6 flex justify-center space-x-4 text-slate-400">
+            <a href="https://linkedin.com/in/mekbul-kelifa-78597a342" class="hover:text-emerald-500 transition-colors"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:kelifamekbul9@gmail.com" class="hover:text-emerald-500 transition-colors"><i class="fas fa-envelope"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+        const htmlElement = document.documentElement;
+
+        // SAFE THEME LOGIC: Wraps localStorage in try-catch to prevent SecurityErrors in sandboxed iframes
+        function getStoredTheme() {
+            try {
+                return localStorage.getItem('theme');
+            } catch (e) {
+                console.warn("Local storage is blocked by sandbox security. Defaulting to system preference.");
+                return null;
+            }
+        }
+
+        function setStoredTheme(theme) {
+            try {
+                localStorage.setItem('theme', theme);
+            } catch (e) {
+                // Silently fail if storage is blocked
+            }
+        }
+
+        // Initialization
+        const storedTheme = getStoredTheme();
+        if (storedTheme === 'dark' || (!storedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            body.classList.add('dark');
+        } else {
+            htmlElement.classList.remove('dark');
+            body.classList.remove('dark');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            body.classList.toggle('dark');
+            setStoredTheme(htmlElement.classList.contains('dark') ? 'dark' : 'light');
+        });
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
